@@ -1,0 +1,26 @@
+# Node.js
+node_modules/
+npm-debug.log
+
+# Hardhat
+/artifacts
+/cache
+/typechain
+
+# Compiled Circom circuits
+/circuits/**/*.r1cs
+/circuits/**/*.sym
+/circuits/**/*.json
+/circuits/**/*.wasm
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+.idea/
+.vscode/
+*.swp

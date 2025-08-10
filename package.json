@@ -1,0 +1,36 @@
+{
+    "name": "vkvote-plus",
+    "version": "1.0.0",
+    "description": "Advanced Anonymous Quadratic Voting System with ZK-SNARKs",
+    "main": "index.js",
+    "scripts": {
+    "test": "npx hardhat test",
+    "compile": "npx hardhat compile",
+    "deploy:local": "npx hardhat run scripts/deploy.js --network localhost",
+    "deploy:goerli": "npx hardhat run scripts/deploy.js --network goerli",
+    "demo": "npx hardhat run scripts/demo.js --network localhost",
+    "node": "npx hardhat node",
+    "clean": "npx hardhat clean"
+  },
+    "keywords": [
+      "blockchain",
+      "zksnark",
+      "voting",
+      "privacy",
+      "ethereum"
+    ],
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+      "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+      "hardhat": "^2.22.5"
+    },
+    "dependencies": {
+      "@openzeppelin/contracts": "^4.9.3",
+      "circomlib": "^2.0.5",
+      "circomlibjs": "^0.1.7",
+      "ffjavascript": "^0.2.61",
+      "fixed-merkle-tree": "^0.7.3",
+      "snarkjs": "^0.7.3"
+    }
+  }
